@@ -1,4 +1,2 @@
 *.pkl
-.venv/
-__pycache__/
-.env
+*.joblib
